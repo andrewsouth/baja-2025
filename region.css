@@ -1,4 +1,4 @@
-/* Shared look for the region pages (london, west) and the journal.
+/* Shared look for the region pages and the journal (from trip-kit in the travel repo; edit it there, not here).
    Each page sets --accent (its color from the trip data) in its own small <style>. */
 :root{
   --paper:#f6f6f3; --ink:#002E5D; --fg:#1F1F1F; --muted:#4A4A4A; --rule:#d9dcd6; --card:#ffffff; --gold:#a5803c;
