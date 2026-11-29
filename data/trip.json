@@ -33,7 +33,7 @@
    "lon": -109.6975,
    "island": "cabo",
    "kind": "sight",
-   "note": "The old town north of the corridor, with papel picado strung over the lanes. We explored it and stocked up at a Mexican grocery store while we waited for one more traveler's flight from California."
+   "note": "The old town north of the corridor, with papel picado strung over the lanes. We explored it and stocked up at a Mexican grocery store while we waited for Zack's flight from California."
   },
   {
    "id": "resort",
@@ -131,7 +131,7 @@
    "island": "cabo",
    "title": "Fly to Los Cabos",
    "base": "Playa Grande Resort, Cabo San Lucas",
-   "body": "A shuttle to the Salt Lake City airport and a full plane south. In Los Cabos we picked up **our van for the week** and explored **San José del Cabo** and its grocery stores (Hailey was thrilled to find the snacks and Tajín she remembered from her mission) while we waited for one more traveler flying in from California. Then down the corridor to the **Playa Grande Resort** at Land's End, wading in the surf at sunset, and a run to a very crowded Costco.",
+   "body": "A shuttle to the Salt Lake City airport and a full plane south. In Los Cabos we picked up **our van for the week** and explored **San José del Cabo** and its grocery stores (Hailey was thrilled to find the snacks and Tajín she remembered from her mission) while we waited for Zack to fly in from California. Then down the corridor to the **Playa Grande Resort** at Land's End, wading in the surf at sunset, and a run to a very crowded Costco.",
    "places": [
     "sjd",
     "san-jose",
@@ -244,7 +244,7 @@
    "island": "cabo",
    "title": "North to La Paz",
    "base": "Our Airbnb on the malecón, La Paz",
-   "body": "One more swim, checkout, and some shopping in town. We dropped our California guest at the airport and headed north to **La Paz**, most of the van asleep on the way. The Airbnb had a beautiful view of the bay. Pizza night, and ice cream for dessert.",
+   "body": "One more swim, checkout, and some shopping in town. We dropped Zack at the airport for his flight back to California and headed north to **La Paz**, most of the van asleep on the way. The Airbnb had a beautiful view of the bay. Pizza night, and ice cream for dessert.",
    "places": [
     "sjd",
     "airbnb"
@@ -257,6 +257,10 @@
     [
      "church",
      "A church along the way"
+    ],
+    [
+     "zack",
+     "Saying goodbye to Zack at the airport"
     ],
     [
      "sleep",

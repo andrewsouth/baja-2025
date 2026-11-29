@@ -25,7 +25,7 @@ PICKS = {
     "tree": (0, 80), "bubbles": (0, 88), "santa": (0, 90), "family": (0, 99), "landsend": (0, 114), "cover": (0, 122),
     "marina": (0, 129),
     # Day 4 North to La Paz
-    "townview": (0, 130), "church": (0, 134), "sleep": (0, 136), "icecream": (1, 1),
+    "townview": (0, 130), "church": (0, 134), "zack": (0, 135), "sleep": (0, 136), "icecream": (1, 1),
     # Day 5 El Caimancito and the malecon
     "caimancito": (1, 11), "sandcastle": (1, 16), "lapazsign": (1, 25), "pearl": (1, 26), "sunsetsisters": (1, 29),
    
