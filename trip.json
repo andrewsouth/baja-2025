@@ -1,0 +1,25 @@
+{
+  "slug": "baja-2025",
+  "title": "Christmas in Baja",
+  "summary": "Eight days over Christmas at the tip of Baja California Sur: a resort at Land's End in Cabo San Lucas, snorkeling at Chileno Beach, two taco tours, then La Paz on the Sea of Cortez with sunrise at Balandra and an afternoon on a catamaran.",
+  "status": "completed",
+  "type": "family",
+  "themes": ["beach", "Christmas", "snorkeling", "sailing", "food"],
+  "when": "",
+  "start": "2025-12-23",
+  "end": "2025-12-30",
+  "group": "South family",
+  "stops": [
+    {"name": "San José del Cabo", "country": "Mexico", "lat": 23.062, "lng": -109.698},
+    {"name": "Cabo San Lucas", "country": "Mexico", "lat": 22.879, "lng": -109.906},
+    {"name": "La Paz", "country": "Mexico", "lat": 24.16, "lng": -110.315},
+    {"name": "Balandra", "country": "Mexico", "lat": 24.322, "lng": -110.324}
+  ],
+  "route": true,
+  "cover": "images/cover.jpg",
+  "cover_caption": "Christmas sunset on Playa Grande, Cabo San Lucas (family photo)",
+  "site": "https://andrewsouth.github.io/baja-2025/",
+  "blog": "https://andrewandcourtenay.blogspot.com/2025/12/christmas-trip-to-mexico-cabo.html",
+  "visibility": "public",
+  "notes": "Built in Nov 2026 from the family blog (andrewandcourtenay.blogspot.com), copied from us-history-2023. Card for the travel atlas (andrewsouth/travel): run ./travel add ../baja-2025 from the travel repo once the site is live."
+}

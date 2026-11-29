@@ -1,0 +1,450 @@
+{
+ "title": "Christmas in Baja 2025",
+ "note": "Built after the fact from the family blog (andrewandcourtenay.blogspot.com), Courtenay's posts 'Christmas Trip to Mexico - Cabo' and 'Christmas Trip to Mexico - La Paz' (December 23 to 30, 2025). Day 1 was Tuesday, December 23. 'island' in this file means region (cabo, lapaz), kept so the build matches the other trip sites. Approximate points: the La Paz Airbnb (on the malecón), the catamaran dock (Marina de La Paz), and the downtown taco tours.",
+ "islands": {
+  "cabo": {
+   "name": "Los Cabos",
+   "color": "#1f6f8b"
+  },
+  "lapaz": {
+   "name": "La Paz",
+   "color": "#b5543a"
+  },
+  "travel": {
+   "name": "Getting there and home",
+   "color": "#a5803c"
+  }
+ },
+ "places": [
+  {
+   "id": "sjd",
+   "name": "Los Cabos International Airport",
+   "short": "Los Cabos airport",
+   "lat": 23.1518,
+   "lon": -109.7215,
+   "island": "cabo",
+   "kind": "airport"
+  },
+  {
+   "id": "san-jose",
+   "name": "San José del Cabo",
+   "short": "San José del Cabo",
+   "lat": 23.0618,
+   "lon": -109.6975,
+   "island": "cabo",
+   "kind": "sight",
+   "note": "The old town north of the corridor, with papel picado strung over the lanes. We explored it and stocked up at a Mexican grocery store while we waited for one more traveler's flight from California."
+  },
+  {
+   "id": "resort",
+   "name": "Playa Grande Resort",
+   "short": "Playa Grande",
+   "lat": 22.8792,
+   "lon": -109.9058,
+   "island": "cabo",
+   "kind": "lodging"
+  },
+  {
+   "id": "playa-grande",
+   "name": "Playa Grande and Land's End",
+   "short": "Land's End",
+   "lat": 22.8775,
+   "lon": -109.9035,
+   "island": "cabo",
+   "kind": "sight",
+   "note": "The Pacific beach in front of the resort, looking at the granite cliffs of Land's End. The surf is too rough for swimming, but fine for wading at sunset and for Christmas family pictures."
+  },
+  {
+   "id": "chileno",
+   "name": "Chileno Beach",
+   "short": "Chileno Beach",
+   "lat": 22.9506,
+   "lon": -109.8063,
+   "island": "cabo",
+   "kind": "sight",
+   "note": "One of the few swimmable beaches on the Cabo corridor: calm water, snorkeling off the rocks, sand for burying siblings, and a picnic lunch on Christmas Eve."
+  },
+  {
+   "id": "cabo-town",
+   "name": "Downtown Cabo San Lucas and the marina",
+   "short": "Downtown and the marina",
+   "lat": 22.8865,
+   "lon": -109.9115,
+   "island": "cabo",
+   "kind": "sight",
+   "note": "Two taco tours, on Christmas Eve and Christmas night, through the lit-up streets and along the marina. Shopping in town on the way out."
+  },
+  {
+   "id": "airbnb",
+   "name": "Our Airbnb on the malecón",
+   "short": "Our Airbnb",
+   "lat": 24.1625,
+   "lon": -110.3128,
+   "island": "lapaz",
+   "kind": "lodging"
+  },
+  {
+   "id": "caimancito",
+   "name": "Playa El Caimancito",
+   "short": "El Caimancito",
+   "lat": 24.2045,
+   "lon": -110.3005,
+   "island": "lapaz",
+   "kind": "sight",
+   "note": "Found after a good bit of searching for a family beach: a small cove on the road to Pichilingue with good snorkeling and plenty of sand for castles."
+  },
+  {
+   "id": "malecon",
+   "name": "The La Paz malecón",
+   "short": "The malecón",
+   "lat": 24.1598,
+   "lon": -110.3158,
+   "island": "lapaz",
+   "kind": "sight",
+   "note": "The waterfront boardwalk right behind our Airbnb: the big LA PAZ letters, the pearl sculpture, Christmas sleighs and ornaments, a sunset over the bay, and a good seafood dinner."
+  },
+  {
+   "id": "balandra",
+   "name": "Balandra Beach",
+   "short": "Balandra",
+   "lat": 24.3215,
+   "lon": -110.324,
+   "island": "lapaz",
+   "kind": "sight",
+   "note": "A protected cove where the water stays thigh-deep far from shore. Entry is by ticketed reservation. We came for the sunrise, waded way out, explored the rocks, and watched people climb the hill above the beach."
+  },
+  {
+   "id": "marina",
+   "name": "Marina de La Paz and the catamaran",
+   "short": "The catamaran",
+   "lat": 24.155,
+   "lon": -110.3245,
+   "island": "lapaz",
+   "kind": "sight",
+   "note": "An afternoon sailing the Bay of La Paz on a catamaran. The kids lay on the trampoline nets, took turns at the wheel, and loved the window in the bathroom floor. Andrew dreams of sailing, and this was a good start."
+  }
+ ],
+ "days": [
+  {
+   "n": 1,
+   "date": "2025-12-23",
+   "island": "cabo",
+   "title": "Fly to Los Cabos",
+   "base": "Playa Grande Resort, Cabo San Lucas",
+   "body": "A shuttle to the Salt Lake City airport and a full plane south. In Los Cabos we picked up **our van for the week** and explored **San José del Cabo** and its grocery stores (Hailey was thrilled to find the snacks and Tajín she remembered from her mission) while we waited for one more traveler flying in from California. Then down the corridor to the **Playa Grande Resort** at Land's End, wading in the surf at sunset, and a run to a very crowded Costco.",
+   "places": [
+    "sjd",
+    "san-jose",
+    "resort",
+    "playa-grande"
+   ],
+   "photos": [
+    [
+     "plane",
+     "On the plane"
+    ],
+    [
+     "bcs",
+     "Welcome to Baja California Sur"
+    ],
+    [
+     "sanjose",
+     "Papel picado in San José del Cabo"
+    ],
+    [
+     "sunsetbeach",
+     "The first sunset on Playa Grande"
+    ],
+    [
+     "nightview",
+     "Cabo San Lucas from the resort at night"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-cabo"
+   ]
+  },
+  {
+   "n": 2,
+   "date": "2025-12-24",
+   "island": "cabo",
+   "title": "Christmas Eve at Chileno Beach",
+   "base": "Playa Grande Resort, Cabo San Lucas",
+   "body": "A devotional and a planning session, then the resort breakfast (Rachel loved the all-you-can-eat sausage and bacon). Games around the resort, then the drive up the corridor to **Chileno Beach** for snorkeling, sand, and a picnic lunch. Back for the pools and hot tubs. That night Courtenay, Lily, and Rachel ordered room service cheeseburgers and watched Christmas Eve fireworks over the city, while Andrew and the big kids took a **taco tour** around Cabo San Lucas.",
+   "places": [
+    "chileno",
+    "cabo-town"
+   ],
+   "photos": [
+    [
+     "chileno",
+     "Chileno Beach"
+    ],
+    [
+     "snorkel",
+     "Snorkeling at Chileno"
+    ],
+    [
+     "buried",
+     "Buried in the sand"
+    ],
+    [
+     "fireworks",
+     "Watching Christmas Eve fireworks"
+    ],
+    [
+     "tacostreet",
+     "Out on the taco tour"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-cabo"
+   ]
+  },
+  {
+   "n": 3,
+   "date": "2025-12-25",
+   "island": "cabo",
+   "title": "Christmas in Cabo",
+   "base": "Playa Grande Resort, Cabo San Lucas",
+   "body": "Christmas morning started with a call to Macey on her mission in Thailand. A slow start, breakfast in the dining room, and a dip in the ocean. Then the resort's **Bubble and Water Balloon Extravaganza** at the main pool (full-sized balloons that never popped) and a visit with Santa. In the late afternoon we took **family pictures on Playa Grande** with Land's End behind us, and finished with Taco Tour number two.",
+   "places": [
+    "playa-grande",
+    "cabo-town"
+   ],
+   "photos": [
+    [
+     "tree",
+     "Christmas morning by the tree"
+    ],
+    [
+     "bubbles",
+     "The Bubble and Water Balloon Extravaganza"
+    ],
+    [
+     "santa",
+     "Meeting Santa in Mexico"
+    ],
+    [
+     "family",
+     "Family pictures on Playa Grande"
+    ],
+    [
+     "marina",
+     "Taco Tour number two, at the marina"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-cabo"
+   ]
+  },
+  {
+   "n": 4,
+   "date": "2025-12-26",
+   "island": "cabo",
+   "title": "North to La Paz",
+   "base": "Our Airbnb on the malecón, La Paz",
+   "body": "One more swim, checkout, and some shopping in town. We dropped our California guest at the airport and headed north to **La Paz**, most of the van asleep on the way. The Airbnb had a beautiful view of the bay. Pizza night, and ice cream for dessert.",
+   "places": [
+    "sjd",
+    "airbnb"
+   ],
+   "photos": [
+    [
+     "townview",
+     "Cabo San Lucas on the way out"
+    ],
+    [
+     "church",
+     "A church along the way"
+    ],
+    [
+     "sleep",
+     "Asleep in the van"
+    ],
+    [
+     "icecream",
+     "Ice cream in La Paz"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-cabo",
+    "christmas-trip-to-mexico-la-paz"
+   ]
+  },
+  {
+   "n": 5,
+   "date": "2025-12-27",
+   "island": "lapaz",
+   "title": "El Caimancito and the malecón",
+   "base": "Our Airbnb on the malecón, La Paz",
+   "body": "We woke to the news that President Jeffrey R. Holland had passed away. After breakfast we went looking for a family beach and ended up at **Playa El Caimancito**: snorkeling and serious sand-castle building. After showers, a walk along the **malecón**, where we could see the back of our Airbnb from the boardwalk, the LA PAZ letters, the Christmas decorations, a sunset over the bay, and a good seafood dinner.",
+   "places": [
+    "caimancito",
+    "malecon"
+   ],
+   "photos": [
+    [
+     "caimancito",
+     "Snorkeling at El Caimancito"
+    ],
+    [
+     "sandcastle",
+     "Sand castles"
+    ],
+    [
+     "lapazsign",
+     "The LA PAZ letters on the malecón"
+    ],
+    [
+     "pearl",
+     "At the pearl on the malecón"
+    ],
+    [
+     "sunsetsisters",
+     "Sisters at sunset"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-la-paz"
+   ]
+  },
+  {
+   "n": 6,
+   "date": "2025-12-28",
+   "island": "lapaz",
+   "title": "Church in Spanish",
+   "base": "Our Airbnb on the malecón, La Paz",
+   "body": "Sacrament meeting in La Paz, all in Spanish. Afterward Claire, Kate, Rachel, and Lily went back to the Airbnb, and the rest of us walked the beach and collected shells. Sunday dinner together at home.",
+   "places": [],
+   "photos": [
+    [
+     "church2",
+     "After church in La Paz"
+    ],
+    [
+     "beachwalk",
+     "A Sunday walk on the beach"
+    ],
+    [
+     "shells",
+     "Shells from the walk"
+    ],
+    [
+     "sundaydinner",
+     "Sunday dinner"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-la-paz"
+   ]
+  },
+  {
+   "n": 7,
+   "date": "2025-12-29",
+   "island": "lapaz",
+   "title": "Balandra and a catamaran",
+   "base": "Our Airbnb on the malecón, La Paz",
+   "body": "Sunrise at **Balandra Beach**, where the cove stays shallow so far out that Lily and Rachel were only thigh-deep a long way from shore (Kate wasn't feeling well, so she and Andrew stayed back). Later in the morning everyone met at the marina for an afternoon **sailing the Bay of La Paz on a catamaran**: trampoline nets, a turn at the wheel, and a window in the bathroom floor. Eric started to feel sick too. Dinner split two ways: McDonald's for the younger girls, tacos with Andrew for the older kids.",
+   "places": [
+    "balandra",
+    "marina"
+   ],
+   "photos": [
+    [
+     "sunrise",
+     "Sunrise at Balandra"
+    ],
+    [
+     "shallow",
+     "Thigh-deep, a long way out"
+    ],
+    [
+     "catamaran",
+     "Our catamaran for the afternoon"
+    ],
+    [
+     "nets",
+     "On the trampoline nets"
+    ],
+    [
+     "wheel",
+     "Rachel at the wheel"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-la-paz"
+   ]
+  },
+  {
+   "n": 8,
+   "date": "2025-12-30",
+   "island": "lapaz",
+   "title": "Home",
+   "base": "",
+   "body": "We drove back down to the Los Cabos airport and flew home to Utah. Thank you, Mexico, for a fantastic family trip!",
+   "places": [
+    "sjd"
+   ],
+   "photos": [
+    [
+     "boatgroup",
+     "The last night in La Paz"
+    ],
+    [
+     "airport",
+     "Heading home"
+    ]
+   ],
+   "posts": [
+    "christmas-trip-to-mexico-la-paz"
+   ]
+  }
+ ],
+ "flights": [],
+ "trains": [],
+ "tips": [
+  [
+   "Celebrate Christmas early at home",
+   "We did our Christmas Eve on December 21 and opened gifts the next morning, then flew out on the 23rd. The traditions stayed home and the trip was the gift."
+  ],
+  [
+   "Split the stay",
+   "Three nights at a resort in Cabo San Lucas for Christmas, then four nights in an Airbnb on the La Paz waterfront. Two very different sides of Baja Sur."
+  ],
+  [
+   "Rent a van at the airport",
+   "A van for the week from the Los Cabos airport made the corridor beaches and the drive to La Paz easy."
+  ],
+  [
+   "Pick the swimmable beaches",
+   "Many Cabo beaches, including the one at our resort, are too rough to swim. Chileno is calm and good for snorkeling; in La Paz, El Caimancito and Balandra are gentle."
+  ],
+  [
+   "Reserve Balandra, and go early",
+   "Entry is by ticketed reservation. Sunrise was beautiful and quiet, and the shallow cove is perfect for little kids."
+  ],
+  [
+   "Shop the grocery stores",
+   "Courtenay loves grocery shopping in other countries; it's half the fun of trying new food. But Costco right before Christmas Eve is a madhouse."
+  ],
+  [
+   "Take a taco tour",
+   "The big kids' favorite nights in Cabo. They went twice."
+  ],
+  [
+   "Go sailing",
+   "A catamaran afternoon on the Bay of La Paz was a highlight for Andrew and the kids."
+  ],
+  [
+   "Go to church",
+   "Sacrament meeting in Spanish in La Paz was a good Sunday."
+  ]
+ ],
+ "videos": [
+  {
+   "title": "Trip video",
+   "url": "https://www.youtube.com/watch?v=Jeoi6CWRils"
+  }
+ ]
+}

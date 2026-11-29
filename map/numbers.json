@@ -1,0 +1,14 @@
+{
+ "cabo": {
+  "san-jose": 1,
+  "playa-grande": 2,
+  "chileno": 3,
+  "cabo-town": 4
+ },
+ "lapaz": {
+  "caimancito": 1,
+  "malecon": 2,
+  "balandra": 3,
+  "marina": 4
+ }
+}

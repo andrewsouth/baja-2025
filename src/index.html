@@ -1,0 +1,152 @@
+<meta charset="utf-8">
+<title>Christmas in Baja 2025 · The South family</title>
+<style>
+/* Tour page: a photo cover, the trip at a glance with the route map, the day-by-day table, the two regions, tips, and a closing banner. */
+:root{
+  --paper:#f5f6f3; --ink:#002E5D; --fg:#1F1F1F; --muted:#4A4A4A; --rule:#d9dcd6; --gold:#a5803c; --card:#ffffff;
+  --display:Georgia,"Times New Roman",serif; --body:Arial,Helvetica,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#11161d; --ink:#b9d2ee; --fg:#e6e8ea; --muted:#a6aeb8; --rule:#2a333e; --gold:#d6b06a; --card:#18202a; color-scheme:dark}}
+body{background:var(--paper);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+a{color:inherit}
+.col{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:normal;text-wrap:balance;margin:0}
+.kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+
+.cover{position:relative;color:#f4f3ee;background:#1b2430 url("{{photo:cover}}") center 55%/cover no-repeat;min-height:min(80vh,640px);display:flex;align-items:flex-end}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,30,.05) 25%,rgba(14,20,30,.35) 55%,rgba(14,20,30,.85) 100%)}
+.cover .col{position:relative;width:100%;padding-block:120px 34px}
+.cover .kicker{color:#f1d9a6}
+.cover h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1;margin-top:10px;letter-spacing:-.01em;text-shadow:0 1px 18px rgba(0,0,0,.35)}
+.cover h1 span{display:block;font-style:italic;font-size:.5em;color:#efe0bd;margin-top:10px;letter-spacing:0}
+.tagline{margin:18px 0 0;font-size:.9rem;letter-spacing:.06em;color:#dfe3e7}
+.tagline b{font-weight:normal;margin:0 8px;color:#f1d9a6}
+.who{margin:8px 0 0;font-size:.85rem;color:#c9d0d8}
+.credit-on{position:absolute;right:max(12px,env(safe-area-inset-right,0px));bottom:8px;font-size:.62rem;color:rgba(255,255,255,.6)}
+
+section{padding-block:44px 6px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.sh h2{font-size:1.75rem;color:var(--ink)}
+.sh .kicker{color:var(--gold);white-space:nowrap}
+.sh::after{content:"";flex:1;border-top:1px solid var(--rule);transform:translateY(-6px)}
+.lede{font-size:1.06rem;max-width:66ch;margin:0 0 20px}
+
+.glancewrap{display:grid;grid-template-columns:250px 1fr;gap:18px;align-items:start}
+.glance{display:grid;grid-template-columns:1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.glance div{background:var(--card);padding:11px 14px;display:grid;gap:2px;min-width:0}
+.glance span{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.glance b{font-family:var(--display);font-weight:normal;font-size:1.08rem;color:var(--ink)}
+.glance small{font-size:.8rem;color:var(--muted)}
+.legend{display:grid;gap:6px;font-size:.84rem;margin-top:14px}
+.legend a{display:flex;align-items:center;gap:8px;color:var(--fg);text-decoration:none}
+.legend a:hover{text-decoration:underline}
+.legend i{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--rule);flex:none}
+.legend .ln{display:inline-block;width:22px;border-top:3px solid #9b3b2e;flex:none;vertical-align:middle;margin-right:4px}
+.legend .fl{border-top:3px dotted #18263a}
+.map{border-radius:4px;overflow:hidden;border:1px solid var(--rule);background:#e9e8e3}
+.map svg{display:block;width:100%;height:auto}
+@media (max-width:700px){.glancewrap{grid-template-columns:1fr}.glance{grid-template-columns:1fr 1fr}}
+
+.it{border-top:2px solid var(--ink)}
+.it .r{display:grid;grid-template-columns:44px minmax(0,1fr) 160px;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.it .hd{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:8px 0}
+.it .d{font-family:var(--display);font-style:italic;font-size:1.25rem;font-weight:bold}
+.it h3{font-size:1.04rem;color:var(--ink)}
+.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline}
+.it .ov{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+.it p{margin:4px 0 0;font-size:.86rem;color:var(--muted)}
+.it .base{margin:0}
+.n{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--ink);color:#fff;font-family:var(--display);font-size:.66rem;margin:0 4px 0 8px;vertical-align:1px}
+.it p .n:first-child{margin-left:0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .n{background:#2c4a6e}}
+@media (max-width:600px){.it .hd{display:none}.it .r{grid-template-columns:38px minmax(0,1fr)}.it .base{grid-column:2}}
+
+.islands{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.isl{background:var(--card);border-radius:4px;overflow:hidden;text-decoration:none;color:inherit;border-top:5px solid var(--c)}
+.isl img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.isl .tx{padding:12px 15px 16px}
+.isl .when{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-weight:bold}
+.isl h3{font-size:1.4rem;color:var(--ink);margin:3px 0 6px}
+.isl p{margin:0;font-size:.9rem;color:var(--muted)}
+.isl:hover h3{text-decoration:underline}
+@media (max-width:620px){.islands{grid-template-columns:1fr}}
+
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.tips div{background:var(--card);padding:12px 15px;display:grid;gap:4px;align-content:start}
+.tips b{font-family:var(--display);font-weight:normal;color:var(--ink);font-size:1.06rem}
+.tips span{font-size:.86rem;color:var(--muted)}
+@media (max-width:760px){.tips{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.tips{grid-template-columns:1fr}}
+.tipnote{font-size:.8rem;color:var(--muted);margin:8px 0 0}
+
+.closing{position:relative;margin-top:48px;color:#f4f3ee;background:#1b2430 url("{{photo:balandra}}") center 50%/cover no-repeat}
+.closing::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,20,30,.8),rgba(14,20,30,.25))}
+.closing .col{position:relative;padding-block:70px 64px}
+.closing h2{font-size:clamp(1.8rem,5vw,2.6rem);font-style:italic}
+.closing p{margin:10px 0 0;color:#dfe3e7;max-width:50ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cta a{color:#f4f3ee;text-decoration:none;border:1px solid rgba(244,243,238,.6);border-radius:99px;padding:8px 16px;font-size:.9rem}
+.cta a:hover{background:rgba(244,243,238,.15)}
+.credits{font-size:.68rem;color:var(--muted);padding-block:14px 30px;line-height:1.6}
+</style>
+{{nav}}
+
+<header class="cover"><div class="col">
+  <p class="kicker">The South family · Baja California Sur · December 2025</p>
+  <h1>Christmas in Baja<span>Eight days of beaches, tacos, and a catamaran</span></h1>
+  <p class="tagline">San José del Cabo<b>·</b>Cabo San Lucas<b>·</b>Chileno Beach<b>·</b>La Paz<b>·</b>Balandra</p>
+  <p class="who">Andrew, Courtenay, Eric, Hailey, Christian, Kate, Claire, Lily, and Rachel, plus a guest from California for Christmas (Macey was serving her mission in Thailand)</p>
+</div><span class="credit-on">Christmas sunset on Playa Grande, Cabo San Lucas</span></header>
+
+<section id="route"><div class="col">
+  <div class="sh"><span class="kicker">The route</span><h2>At a glance</h2></div>
+  <p class="lede">We celebrated Christmas early at home, with Christmas Eve on December 21 and presents the next morning, and then flew south to the tip of the Baja peninsula for the real thing. Three nights at a resort at Land's End in Cabo San Lucas, with snorkeling at Chileno Beach, two taco tours, and Christmas Day in a pool full of bubbles. Then four nights in an Airbnb on the waterfront in La Paz, a quieter Mexican city on the Sea of Cortez: sand castles, church in Spanish, a sunrise at Balandra, and an afternoon under sail.</p>
+  <div class="glancewrap">
+    <div>
+      <div class="glance">
+        <div><span>When</span><b>Dec 23 to 30, 2025</b><small>8 days, over Christmas</small></div>
+        <div><span>Travelers</span><b>Ten</b><small>Parents, seven of the eight kids, and one guest</small></div>
+        <div><span>Fly in, fly home</span><b>Los Cabos</b><small>From Salt Lake City</small></div>
+        <div><span>Getting around</span><b>A rented van</b><small>From the airport, for the whole week</small></div>
+        <div><span>Driving</span><b>About 375 miles</b><small>Most of it Cabo to La Paz and back</small></div>
+      </div>
+      <div class="legend">
+        <a href="cabo.html"><i style="background:#1f6f8b"></i>Los Cabos · Days 1 to 4</a>
+        <a href="lapaz.html"><i style="background:#b5543a"></i>La Paz · Days 4 to 8</a>
+        <span><span class="ln"></span>Driving</span>
+      </div>
+    </div>
+    <div class="map" role="img" aria-label="Relief map of the southern tip of the Baja California peninsula showing the drives from the Los Cabos airport to San José del Cabo and Cabo San Lucas, north to La Paz, and back to the airport">
+    {{map:overview}}
+    </div>
+  </div>
+</div></section>
+
+<section class="days"><div class="col">
+  <div class="sh"><span class="kicker">Itinerary</span><h2>Day by day</h2></div>
+  <div class="it">
+  {{itinerary}}
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">Two parts</span><h2>Where we went</h2></div>
+  <div class="islands">
+    <a class="isl" href="cabo.html" style="--c:#1f6f8b"><img src="{{photo:family}}" alt="The family on Playa Grande on Christmas afternoon"><div class="tx"><span class="when">Days 1 to 4 · 3 nights</span><h3>Los Cabos</h3><p>San José del Cabo, a resort at Land's End, snorkeling at Chileno Beach, two taco tours, and a Christmas Day of bubbles, Santa, and family pictures on the beach.</p></div></a>
+    <a class="isl" href="lapaz.html" style="--c:#b5543a"><img src="{{photo:pearl}}" alt="The family at the pearl sculpture on the La Paz malecón"><div class="tx"><span class="when">Days 4 to 8 · 4 nights</span><h3>La Paz</h3><p>An Airbnb on the malecón, sand castles at El Caimancito, church in Spanish, sunrise at Balandra, and a catamaran on the Bay of La Paz.</p></div></a>
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">If you go</span><h2>What we'd tell a friend</h2></div>
+  {{tips}}
+  <p class="tipnote">Gathered from Courtenay's two posts on the family blog, which have hundreds more photos.</p>
+</div></section>
+
+<footer class="closing"><div class="col">
+  <h2>"Thank you, Mexico, for a fantastic family trip!"</h2>
+  <p>Eight days, two towns, two taco tours, one catamaran, and a Christmas the kids won't forget.</p>
+  <p class="cta"><a href="journal.html">Every blog post</a>{{videos}}</p>
+</div></footer>
+<div class="col credits">{{credits}}</div>

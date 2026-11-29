@@ -1,0 +1,33 @@
+<meta charset="utf-8">
+<title>Journal · Christmas in Baja 2025</title>
+<link rel="stylesheet" href="region.css">
+<style>:root{--accent:#a5803c}.banner{--photo:url("{{photo:tree}}")}
+.jr{display:grid;grid-template-columns:70px minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.jr .d{font-family:var(--display);font-style:italic;font-weight:bold;font-size:1.1rem}
+.jr h3{font-size:1.05rem;color:var(--ink)}
+.jr .ov{font-size:.78rem;color:var(--muted)}
+.jr ul{margin:6px 0 0;padding-left:18px;font-size:.92rem}
+.jr li{margin:2px 0}
+.vids{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.vids a{border:1px solid var(--rule);background:var(--card);border-radius:99px;padding:8px 16px;text-decoration:none;color:var(--ink)}
+.vids a:hover{border-color:var(--accent)}
+</style>
+{{nav}}
+
+<header class="banner"><div class="col">
+  <p class="kicker">Two blog posts and a video</p>
+  <h1>The Journal<span>Courtenay's posts, day by day</span></h1>
+</div><span class="credit-on">Christmas morning in Cabo</span><div class="bar"></div></header>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">The original</span><h2>From the family blog</h2></div>
+  <p class="lede">Everything on this site comes from the family blog, where Courtenay wrote up the trip in two posts, <a href="https://andrewandcourtenay.blogspot.com/2025/12/christmas-trip-to-mexico-cabo.html">Cabo</a> and <a href="https://andrewandcourtenay.blogspot.com/2025/12/christmas-trip-to-mexico-la-paz.html">La Paz</a>, with about 250 photos. The Cabo post opens with a short video of the whole trip.</p>
+  <div class="vids">{{videos}}</div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">Every post</span><h2>Day by day</h2></div>
+  {{journal}}
+  <nav class="pager"><a href="lapaz.html">← La Paz</a><a href="index.html">Back to the tour →</a></nav>
+</div></section>
+<div class="col credits">{{credits}}</div>
